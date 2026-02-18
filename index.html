@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CraveMate AI - Acode Edition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🍽️ CraveMate AI</h1>
+            <p>Your AI-powered food match & personal chef</p>
+        </div>
+
+        <div class="search-section">
+            <div class="search-container">
+                <input type="text" id="cravingInput" class="search-input" placeholder="What's your mood? (e.g. something greasy or healthy)">
+                <button id="searchBtn" class="search-btn">Find Food</button>
+            </div>
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="hearty">🥩 Hearty</button>
+                <button class="filter-btn" data-filter="light">🍃 Light</button>
+                <button class="filter-btn" data-filter="cheat">🍟 Cheat</button>
+                <button class="filter-btn" data-filter="casual">👕 Casual</button>
+            </div>
+        </div>
+
+        <div id="resultsSection" class="results-section"></div>
+
+        <div class="stats-section">
+            <h3>📖 My Saved Recipes</h3>
+            <div id="savedRecipes" class="saved-grid"></div>
+        </div>
+    </div>
+
+    <div id="recipeModal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="recipeDetail"></div>
+            <div id="modalControls" style="margin-top:20px; display:none;">
+                <button id="saveRecipeBtn" class="search-btn" style="width:100%; background: #27ae60;">Save to Cookbook</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
